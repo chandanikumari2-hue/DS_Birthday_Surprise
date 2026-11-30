@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DS Bhai - Birthday Mission</title>
+    <link rel="stylesheet" href="style.css">
+<script type="importmap">
+{
+    "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+}
+</script>
+</head>
+<body>
+
+    <canvas id="matrix"></canvas>
+
+    <div class="container">
+
+        <section id="welcomeScreen" class="screen">
+            <h1 class="glow">DS BHAI</h1>
+            <h2>SECRET BIRTHDAY MISSION</h2>
+            <p class="subtitle">Initializing Birthday Surprise System...</p>
+            <button id="startButton">START MISSION</button>
+        </section>
+
+        <section id="terminalScreen" class="screen hidden">
+            <h2>ACCESSING SECRET FILES...</h2>
+            <div id="terminalOutput"></div>
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+            <p id="loadingText">0% Complete</p>
+        </section>
+
+        <section id="profileScreen" class="screen hidden">
+            <h1>ACCESS GRANTED</h1>
+            <h2>MISSION TARGET IDENTIFIED</h2>
+
+            <div class="profile-box">
+                <p>Name: DS Bhai</p>
+                <p>Profession: Engineer</p>
+                <p>Special Status: LEGEND</p>
+                <p>Mission: Celebrate Birthday</p>
+            </div>
+
+            <button id="unlockButton">UNLOCK SURPRISE</button>
+        </section>
+
+        <section id="finalScreen" class="screen hidden">
+            <h1 class="birthday-title">HAPPY BIRTHDAY!</h1>
+            <h2>DS BHAI 🎉</h2>
+
+            <p class="birthday-message">
+                May your life always compile successfully,
+                your dreams never crash,
+                and your happiness have unlimited storage!
+            </p>
+
+            <button id="birthdayButton">OPEN FINAL SURPRISE</button>
+        </section>
+
+<!-- PART 3: ULTIMATE SURPRISE -->
+
+<section id="surpriseScreen" class="screen hidden">
+
+    <h1 class="birthday-title">MISSION COMPLETE!</h1>
+
+    <h2>HAPPY BIRTHDAY DS BHAI 🎂</h2>
+
+   
+<div class="surprise-showcase">
+
+   
+
+    <!-- DS Bhai Photo -->
+    <div class="photo-section">
+        <h3>👨‍💻 MISSION TARGET</h3>
+
+        <div class="photo-frame">
+            <img src="ds-bhai.png" alt="DS Bhai">
+            <div class="photo-caption">
+                DS BHAI - THE LEGEND
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+    <p class="birthday-message">
+        Make a wish, DS Bhai!
+        Your special day has arrived.
+    </p>
+
+    <button id="celebrateButton">
+        LAUNCH FIREWORKS 🎆
+    </button>
+
+    <canvas id="fireworks"></canvas>
+	<canvas id="confetti"></canvas>
+
+
+  
+<!-- SOUNDCLOUD BIRTHDAY MUSIC -->
+
+<div class="music-player">
+
+    <h3>🎵 Birthday Music for DS Bhai</h3>
+
+    <iframe
+        id="soundcloudPlayer"
+        width="100%"
+        height="300"
+        scrolling="no"
+        frameborder="no"
+        allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A348717420&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+    </iframe>
+
+</div>
+
+
+</section>
+
+    </div>
+
+
+<script src="https://w.soundcloud.com/player/api.js"></script>
+<script src="script.js"></script>
+<script type="module" src="cake.js"></script>
+
+</body>
+</html>
